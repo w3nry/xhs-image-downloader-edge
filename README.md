@@ -7,10 +7,10 @@
 
 ## 安装
 
-1. 打开 Edge，进入 `edge://extensions/`。
+1. 打开 Edge，进入 `edge://extensions/`
 2. 打开左侧或页面上的「开发人员模式」。
 3. 点击「加载解压缩的扩展」。
-4. 选择本文件夹：`xhs-image-downloader-edge`。
+4. 选择本文件夹：`xhs-image-downloader-edge`
 5. 打开或刷新小红书笔记页面后使用。
 
 ## 说明
